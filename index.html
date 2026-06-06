@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Geprek Kebonagung | Pedasnya Pas, Harganya Bersahabat</title>
+    <meta name="description" content="Nikmati ayam geprek crispy dengan 14+ pilihan sambal dan topping keju mozarella. Harga terjangkau mulai Rp15.000. Pesan sekarang via WhatsApp!">
+    <meta name="keywords" content="ayam geprek, ayam geprek kebonagung, makanan pedas, ayam crispy, mie pedas, pempek, gorengan">
+    <meta name="author" content="Ayam Geprek Kebonagung">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ayam Geprek Kebonagung">
+    <meta property="og:description" content="Pedasnya Pas, Harganya Bersahabat">
+    <meta property="og:image" content="assets/images/hero/hero.png">
+    <meta property="og:url" content="https://ayamgeprekkebonagung.com">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FBBF24',
+                        secondary: '#111827',
+                        background: '#FFFFFF',
+                        accent: '#EF4444',
+                        text: '#1F2937',
+                        textLight: '#6B7280',
+                        border: '#E5E7EB',
+                        surface: '#F9FAFB',
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Ayam Geprek Kebonagung",
+      "image": "assets/images/hero/hero.png",
+      "description": "Ayam geprek crispy dengan berbagai varian sambal dan topping",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Kebonagung No. 1",
+        "addressLocality": "Kebonagung",
+        "addressRegion": "Jawa Tengah",
+        "addressCountry": "ID"
+      },
+      "telephone": "+6281234567890",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "priceRange": "Rp",
+      "servesCuisine": "Indonesian, Fast Food"
+    }
+    </script>
+</head>
+<body class="bg-background text-text font-inter antialiased">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-12">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-poppins font-bold text-2xl text-primary drop-shadow-md tracking-wide">
+                        Geprek<span class="text-secondary drop-shadow-sm">Kebonagung</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#beranda" class="text-secondary hover:text-primary font-medium transition">Beranda</a>
+                    <a href="#menu" class="text-secondary hover:text-primary font-medium transition">Menu</a>
+                    <a href="#tentang" class="text-secondary hover:text-primary font-medium transition">Tentang Kami</a>
+                    <a href="#kontak" class="text-secondary hover:text-primary font-medium transition">Kontak</a>
+                    <a href="#menu" class="bg-primary hover:bg-yellow-500 text-secondary font-semibold py-2 px-6 rounded-full transition-colors shadow-sm hover:shadow-md">
+                        Pesan Sekarang
+                    </a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" aria-label="Buka menu" aria-expanded="false" class="text-secondary hover:text-primary focus:outline-none">
+                        <i data-lucide="menu" class="w-8 h-8"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#beranda" class="mobile-link block px-3 py-2 text-base font-medium text-text hover:text-primary hover:bg-surface rounded-md">Beranda</a>
+                <a href="#menu" class="mobile-link block px-3 py-2 text-base font-medium text-text hover:text-primary hover:bg-surface rounded-md">Menu</a>
+                <a href="#tentang" class="mobile-link block px-3 py-2 text-base font-medium text-text hover:text-primary hover:bg-surface rounded-md">Tentang Kami</a>
+                <a href="#kontak" class="mobile-link block px-3 py-2 text-base font-medium text-text hover:text-primary hover:bg-surface rounded-md">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="beranda" class="relative pt-24 pb-16 md:pt-32 md:pb-24 lg:pt-40 lg:pb-32 overflow-hidden flex items-center min-h-[90vh]">
+        <div class="absolute inset-0 z-0">
+            <img src="assets/images/hero/hero.png" alt="Ayam Geprek Close-up" class="w-full h-full object-cover" loading="eager">
+            <div class="absolute inset-0 bg-gradient-to-r from-secondary/80 to-secondary/40"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center md:text-left">
+            <h1 class="font-poppins font-bold text-white text-4xl sm:text-5xl lg:text-6xl leading-tight mb-6 reveal-on-scroll text-shadow-sm max-w-3xl">
+                Pedasnya Pas, Harganya Bersahabat
+            </h1>
+            <p class="text-gray-100 text-lg md:text-xl mb-10 reveal-on-scroll delay-100 max-w-2xl text-shadow-sm">
+                Nikmati ayam geprek crispy dengan 14+ pilihan sambal dan topping keju mozarella yang meleleh. Pesan sekarang untuk makan siangmu!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start reveal-on-scroll delay-200">
+                <a href="#menu" class="bg-primary hover:bg-yellow-500 text-secondary font-bold text-lg py-3 px-8 rounded-full transition-transform hover:scale-105 shadow-lg text-center">
+                    Lihat Menu
+                </a>
+                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border-2 border-white text-white font-bold text-lg py-3 px-8 rounded-full transition-transform hover:scale-105 shadow-lg text-center flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i> Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tentang Kami Section -->
+    <section id="tentang" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 reveal-on-scroll">
+                    <div class="relative rounded-2xl overflow-hidden shadow-soft aspect-w-4 aspect-h-3">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Suasana Ayam Geprek Kebonagung" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2 reveal-on-scroll delay-100">
+                    <h2 class="font-poppins font-bold text-3xl md:text-4xl text-secondary mb-6">Tentang Kami</h2>
+                    <p class="text-text mb-6 leading-relaxed">
+                        Ayam Geprek Kebonagung hadir dengan misi menyajikan ayam geprek berkualitas dengan harga terjangkau. Berawal dari kecintaan pada masakan pedas lokal, kami mengembangkan berbagai varian sambal dan topping modern.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-0.5"></i>
+                            <span>Kualitas bahan segar setiap hari</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-0.5"></i>
+                            <span>Harga bersahabat untuk pelajar & karyawan</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-0.5"></i>
+                            <span>Porsi yang sangat mengenyangkan</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-primary flex-shrink-0 mt-0.5"></i>
+                            <span>14+ pilihan rasa dan topping beragam</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Favorit Section -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal-on-scroll">
+                <h2 class="font-poppins font-bold text-3xl md:text-4xl text-secondary mb-4">Menu Favorit Kami</h2>
+                <p class="text-textLight text-lg">Paling banyak dipesan oleh pelanggan setia kami</p>
+            </div>
+            
+            <div id="featured-menu-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll delay-100">
+                <!-- Rendered by menu.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Lengkap Section -->
+    <section id="menu" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10 reveal-on-scroll">
+                <h2 class="font-poppins font-bold text-3xl md:text-4xl text-secondary mb-4">Menu Lengkap</h2>
+                <p class="text-textLight text-lg">Pilih dari puluhan menu lezat kami</p>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="mb-10 reveal-on-scroll delay-100">
+                <div class="max-w-md mx-auto mb-6 relative">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <i data-lucide="search" class="h-5 w-5 text-textLight"></i>
+                    </div>
+                    <input type="text" id="menu-search" class="block w-full pl-10 pr-3 py-3 border border-border rounded-xl leading-5 bg-white placeholder-textLight focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition duration-150 ease-in-out sm:text-sm" placeholder="Cari menu favoritmu...">
+                </div>
+
+                <div class="flex flex-nowrap overflow-x-auto pb-4 justify-start md:justify-center gap-2 hide-scrollbar">
+                    <button data-category="all" class="filter-btn flex-shrink-0 px-6 py-2 rounded-full border-2 border-primary bg-primary text-secondary font-semibold text-sm transition-colors">Semua</button>
+                    <button data-category="ayam-geprek" class="filter-btn flex-shrink-0 px-6 py-2 rounded-full border-2 border-border bg-transparent text-text hover:border-primary font-semibold text-sm transition-colors">Ayam Geprek</button>
+                    <button data-category="mie" class="filter-btn flex-shrink-0 px-6 py-2 rounded-full border-2 border-border bg-transparent text-text hover:border-primary font-semibold text-sm transition-colors">Mie Pedas</button>
+                    <button data-category="pempek" class="filter-btn flex-shrink-0 px-6 py-2 rounded-full border-2 border-border bg-transparent text-text hover:border-primary font-semibold text-sm transition-colors">Pempek</button>
+                    <button data-category="gorengan" class="filter-btn flex-shrink-0 px-6 py-2 rounded-full border-2 border-border bg-transparent text-text hover:border-primary font-semibold text-sm transition-colors">Gorengan</button>
+                </div>
+            </div>
+
+            <!-- Full Menu Grid -->
+            <div id="full-menu-container" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 reveal-on-scroll delay-200">
+                <!-- Rendered by menu.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Section -->
+    <section id="keunggulan" class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <h2 class="font-poppins font-bold text-3xl md:text-4xl text-secondary mb-4">Mengapa Memilih Kami?</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6 reveal-on-scroll">
+                    <div class="w-20 h-20 mx-auto bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="tag" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-xl text-secondary mb-3">Harga Terjangkau</h3>
+                    <p class="text-textLight">Mulai dari Rp15.000, sangat cocok untuk pelajar dan karyawan.</p>
+                </div>
+                <div class="text-center p-6 reveal-on-scroll delay-100">
+                    <div class="w-20 h-20 mx-auto bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="flame" class="w-10 h-10 text-accent"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-xl text-secondary mb-3">Banyak Pilihan Rasa</h3>
+                    <p class="text-textLight">14+ varian sambal dan topping keju, mozarella, mentai pilihan.</p>
+                </div>
+                <div class="text-center p-6 reveal-on-scroll delay-200">
+                    <div class="w-20 h-20 mx-auto bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="drumstick" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-xl text-secondary mb-3">Porsi Mengenyangkan</h3>
+                    <p class="text-textLight">Ayam crispy besar ditambah nasi hangat yang memuaskan perut Anda.</p>
+                </div>
+                <div class="text-center p-6 reveal-on-scroll delay-300">
+                    <div class="w-20 h-20 mx-auto bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="star" class="w-10 h-10 text-primary"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-xl text-secondary mb-3">Bahan Berkualitas</h3>
+                    <p class="text-textLight">Ayam segar harian, sambal homemade terbaik tanpa bahan pengawet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Section -->
+    <section id="testimoni" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <h2 class="font-poppins font-bold text-3xl md:text-4xl text-secondary mb-4">Apa Kata Pelanggan Kami?</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-soft relative reveal-on-scroll">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-12 h-12 text-primary opacity-10"></i>
+                    <div class="flex items-center gap-1 mb-4 text-primary">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-text italic mb-6">"Ayam geprek mozarellanya juara! Kejunya melimpah dan sambalnya pas di lidah. Harganya juga cocok buat kantong mahasiswa."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="Rina" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-poppins font-semibold text-secondary">Rina</h4>
+                            <p class="text-sm text-textLight">Mahasiswa UNS</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-soft relative reveal-on-scroll delay-100">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-12 h-12 text-primary opacity-10"></i>
+                    <div class="flex items-center gap-1 mb-4 text-primary">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-text italic mb-6">"Porsinya besar, ayamnya crispy, dan pilihan rasa banyak banget. Langganan pesen buat tim tiap hari Jumat siang!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?img=11" alt="Budi" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-poppins font-semibold text-secondary">Budi</h4>
+                            <p class="text-sm text-textLight">Karyawan Swasta</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-soft relative reveal-on-scroll delay-200">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-12 h-12 text-primary opacity-10"></i>
+                    <div class="flex items-center gap-1 mb-4 text-primary">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-text italic mb-6">"Anak-anak suka yang cheese spicy mayo karena ngga terlalu pedas. Pesan buat keluarga selalu puas karena cepat dan rasanya enak."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?img=9" alt="Ibu Sari" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-poppins font-semibold text-secondary">Ibu Sari</h4>
+                            <p class="text-sm text-textLight">Warga Kebonagung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pattern-dots text-secondary"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal-on-scroll">
+            <h2 class="font-poppins font-bold text-4xl md:text-5xl text-secondary mb-6">Yuk, Pesan Sekarang!</h2>
+            <p class="text-secondary/80 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-medium">
+                Jangan tunggu sampai lapar melanda. Pesan via WhatsApp dan nikmati ayam geprek favoritmu dalam hitungan menit.
+            </p>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-secondary hover:bg-gray-800 text-white font-bold text-lg py-4 px-10 rounded-full transition-all hover:scale-105 hover:shadow-xl shadow-lg">
+                <i data-lucide="message-circle" class="w-6 h-6 text-[#25D366]"></i> Pesan Sekarang via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-secondary text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <a href="#" class="font-poppins font-bold text-3xl text-primary block mb-4">
+                        Geprek<span class="text-white">Kebonagung</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Pedasnya Pas, Harganya Bersahabat. Pilihan terbaik untuk makan siang dan malam Anda.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-secondary transition-colors" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-secondary transition-colors" aria-label="Facebook">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kontak -->
+                <div>
+                    <h3 class="font-poppins font-semibold text-lg text-white mb-6 uppercase tracking-wider">Kontak Kami</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i data-lucide="phone" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                            <span>0812-3456-7890</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i data-lucide="mail" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                            <span>halo@ayamgeprekkebonagung.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Alamat -->
+                <div>
+                    <h3 class="font-poppins font-semibold text-lg text-white mb-6 uppercase tracking-wider">Alamat</h3>
+                    <div class="flex items-start gap-3 text-gray-400">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                        <p>Jl. Kebonagung No. 1<br>Kecamatan Kebonagung<br>Jawa Tengah</p>
+                    </div>
+                </div>
+
+                <!-- Jam Buka -->
+                <div>
+                    <h3 class="font-poppins font-semibold text-lg text-white mb-6 uppercase tracking-wider">Jam Operasional</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between border-b border-gray-700 pb-2">
+                            <span>Senin - Jumat</span>
+                            <span class="text-white">10.00 - 21.00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-700 pb-2">
+                            <span>Sabtu - Minggu</span>
+                            <span class="text-white">09.00 - 22.00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Ayam Geprek Kebonagung. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <button id="wa-floater" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 group" aria-label="Chat WhatsApp">
+        <span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-75"></span>
+        <i data-lucide="message-circle" class="w-8 h-8 relative z-10"></i>
+    </button>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+    
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
